@@ -115,6 +115,7 @@ Model Context Protocol (MCP) servers enable AI assistants like Claude to interac
 
 ## Tools & Utilities
 
+- [GoHighLevel Cost Calculator](https://gcc.earif.com/) — Estimate SMS, email, calling and AI usage costs for a HighLevel location.
 - [serpapps/gohighlevel-downloader](https://github.com/serpapps/gohighlevel-downloader) — Download videos from GoHighLevel course areas.
 - [mohsenr1/gohighlevel_api_php](https://github.com/mohsenr1/gohighlevel_api_php) — PHP tools for GHL including funnel hierarchy viewer and calendar free-slots optimiser.
 - [prompted365/ghl-nerd-v3](https://github.com/prompted365/ghl-nerd-v3) — GoHighLevel expert helper and knowledge base for GHL users and agency owners.
