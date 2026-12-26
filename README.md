@@ -75,7 +75,7 @@ Model Context Protocol (MCP) servers enable AI assistants like Claude to interac
 - [robbyDAninja/7fa-ghl-mcp](https://github.com/robbyDAninja/7fa-ghl-mcp) — Efficient MCP server with 34 essential tools optimised for agency management.
 - [geopopos/ghl-convo-mcp](https://github.com/geopopos/ghl-convo-mcp) — Specialised MCP server for GHL conversations, tasks, and calendar appointments.
 - [CryptoJym/gohighlevel-mcp](https://github.com/CryptoJym/gohighlevel-mcp) — Lightweight MCP server for Claude Desktop with 21 CRM automation tools.
-
+- [CRM Lead Guard & Deduplication Auditor](https://apify.com/hadj_studio/crm-lead-guard-dedup-auditor) — Automated GoHighLevel & HubSpot webhook race-condition and lead deduplication auditor available as a live Apify Actor and Remote MCP Server ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
 ## Marketplace App Templates
 
 - [GoHighLevel/ghl-marketplace-app-template](https://github.com/GoHighLevel/ghl-marketplace-app-template) — Official Express.js + Vue 3 template for building GHL Marketplace apps with OAuth.
