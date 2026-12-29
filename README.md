@@ -115,6 +115,7 @@ Model Context Protocol (MCP) servers enable AI assistants like Claude to interac
 
 ## Tools & Utilities
 
+- [Free GoHighLevel Dashboard for Google Sheets](https://chromiumdata.com/portfolio/free-ghl-dashboard-in-sheets) — Review opportunities, pipeline stages, appointments and no-shows for one GoHighLevel location.
 - [serpapps/gohighlevel-downloader](https://github.com/serpapps/gohighlevel-downloader) — Download videos from GoHighLevel course areas.
 - [mohsenr1/gohighlevel_api_php](https://github.com/mohsenr1/gohighlevel_api_php) — PHP tools for GHL including funnel hierarchy viewer and calendar free-slots optimiser.
 - [prompted365/ghl-nerd-v3](https://github.com/prompted365/ghl-nerd-v3) — GoHighLevel expert helper and knowledge base for GHL users and agency owners.
